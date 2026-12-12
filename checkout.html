@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Checkout | Natural Bite</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header class="header">
+
+        <a href="index.html" class="logo">
+            Natural <span>Bite</span>
+        </a>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="cart.html">My Cart</a>
+        </nav>
+
+    </header>
+
+    <div class="checkout-box">
+
+        <h2>Delivery Address</h2>
+
+        <form action="order-confirmation.html" method="get">
+
+            <label>Full Name</label>
+
+            <input
+                type="text"
+                placeholder="Enter full name"
+                required
+            >
+
+            <label>Mobile Number</label>
+
+            <input
+                type="tel"
+                placeholder="10 digit mobile number"
+                pattern="[0-9]{10}"
+                maxlength="10"
+                required
+            >
+
+            <label>Alternate Mobile Number</label>
+
+            <input
+                type="tel"
+                placeholder="Alternate mobile number"
+                pattern="[0-9]{10}"
+                maxlength="10"
+            >
+
+            <label>House / Flat / Building</label>
+
+            <input
+                type="text"
+                placeholder="Enter house or flat number"
+                required
+            >
+
+            <label>Street / Road</label>
+
+            <input
+                type="text"
+                placeholder="Enter street or road name"
+                required
+            >
+
+            <label>Area / Locality</label>
+
+            <input
+                type="text"
+                placeholder="Enter your area"
+                required
+            >
+
+            <label>Landmark</label>
+
+            <input
+                type="text"
+                placeholder="Nearby landmark"
+            >
+            <label>City</label>
+
+            <input
+                type="text"
+                placeholder="Enter city"
+                required
+            >
+            <label>State</label>
+
+            <select required>
+
+                <option value="">Select State</option>
+                <option>Madhya Pradesh</option>
+                <option>Maharashtra</option>
+                <option>Rajasthan</option>
+                <option>Uttar Pradesh</option>
+                <option>Gujarat</option>
+                <option>Delhi</option>
+                <option>Other</option>
+
+            </select>
+
+
+            <label>PIN Code</label>
+
+            <input
+                type="text"
+                placeholder="Enter 6 digit PIN code"
+                pattern="[0-9]{6}"
+                maxlength="6"
+                required
+            >
+            <label>Address Type</label>
+
+            <select required>
+
+                <option value="">Select Address Type</option>
+                <option>Home</option>
+                <option>Office</option>
+                <option>Other</option>
+
+            </select>
+            <label>Delivery Instructions</label>
+            <textarea
+                rows="4"
+                placeholder="Any special delivery instructions?"
+            ></textarea>
+
+
+            <button type="submit" class="btn">
+                Place Order
+            </button>
+
+        </form>
+
+    </div>
+
+</body>
+
+</html>
